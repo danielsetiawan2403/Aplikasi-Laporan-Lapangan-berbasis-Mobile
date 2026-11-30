@@ -75,11 +75,11 @@ Prasyarat: [Node.js](https://nodejs.org) (versi LTS), Git, dan aplikasi **Expo G
 
 | Form kosong | Daftar laporan |
 |:---:|:---:|
-| ![Form kosong](assets/screenshots/form-kosong.png) | ![Daftar laporan](assets/screenshots/daftar-laporan.png) |
+| ![Form kosong](assets/screenshots/form-kosong.jpeg) | ![Daftar laporan](assets/screenshots/daftar-laporan.jpeg) |
 
 | Mode edit | Konfirmasi hapus |
 |:---:|:---:|
-| ![Mode edit](assets/screenshots/mode-edit.png) | ![Konfirmasi hapus](assets/screenshots/konfirmasi-hapus.png) |
+| ![Mode edit](assets/screenshots/mode-edit.jpeg) | ![Konfirmasi hapus](assets/screenshots/konfirmasi-hapus.jpeg) |
 
 ## Cara Penggunaan
 
