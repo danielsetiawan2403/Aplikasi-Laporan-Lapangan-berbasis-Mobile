@@ -1,0 +1,93 @@
+# Aplikasi Laporan Kondisi Lapangan
+
+Aplikasi mobile sederhana untuk mencatat laporan kondisi lapangan secara offline. Dibuat dengan **React Native (Expo)**, **TypeScript**, dan **SQLite** (`expo-sqlite`).
+
+## Identitas Pembuat
+
+| | |
+|---|---|
+| **Nama** | Daniel Setiawan |
+| **NIM** | 41155050240018 |
+| **Program Studi** | Teknik Informatika |
+| **Universitas** | Universitas Langlangbuana |
+
+## Deskripsi Tugas
+
+Tugas ini membuat aplikasi yang menerapkan operasi **CRUD** (Create, Read, Update, Delete) pada database lokal SQLite. Pengguna dapat mencatat temuan di lapangan beserta status kondisinya.
+
+Fitur utama:
+
+- **Create**: menambah laporan baru (lokasi, status kondisi, deskripsi). Tanggal dan jam tersimpan otomatis.
+- **Read**: menampilkan daftar laporan, yang terbaru di atas.
+- **Update**: mengubah laporan yang sudah ada lewat tombol *Edit*.
+- **Delete**: menghapus laporan dengan dialog konfirmasi.
+- **Validasi**: nama lokasi wajib diisi.
+- **Status kondisi** berwarna: `Aman` (hijau), `Perlu Perbaikan` (oranye), `Bahaya` (merah).
+- **Offline**: data tersimpan di perangkat (`laporan_lapangan.db`) dan tetap ada setelah aplikasi ditutup.
+
+## Teknologi
+
+- React Native + Expo
+- TypeScript
+- expo-sqlite
+- react-native-safe-area-context
+
+## Struktur Proyek
+
+```
+laporan-lapangan/
+├── App.tsx        # antarmuka: form input dan daftar laporan
+├── database.ts    # inisialisasi database dan fungsi CRUD
+├── docs/          # screenshot tampilan aplikasi
+└── README.md
+```
+
+## Cara Menjalankan (dari GitHub)
+
+Prasyarat: [Node.js](https://nodejs.org) (versi LTS), Git, dan aplikasi **Expo Go** di HP (atau emulator Android/iOS).
+
+1. Clone repositori:
+
+   ```bash
+   git clone https://github.com/<username>/<nama-repo>.git
+   cd <nama-repo>
+   ```
+
+2. Pasang dependensi:
+
+   ```bash
+   npm install
+   npx expo install expo-sqlite react-native-safe-area-context
+   ```
+
+3. Jalankan aplikasi:
+
+   ```bash
+   npx expo start
+   ```
+
+4. Buka di perangkat:
+   - **HP**: pindai QR code dengan Expo Go (Android) atau kamera (iOS). HP dan komputer harus satu jaringan Wi-Fi.
+   - **Emulator Android**: tekan `a` di terminal.
+   - **Simulator iOS** (macOS): tekan `i`.
+
+## Tampilan Aplikasi
+
+| Form kosong | Daftar laporan |
+|:---:|:---:|
+| ![Form kosong](assets/screenshots/form-kosong.png) | ![Daftar laporan](assets/screenshots/daftar-laporan.png) |
+
+| Mode edit | Konfirmasi hapus |
+|:---:|:---:|
+| ![Mode edit](assets/screenshots/mode-edit.png) | ![Konfirmasi hapus](assets/screenshots/konfirmasi-hapus.png) |
+
+## Cara Penggunaan
+
+1. Isi **Lokasi / Titik Pantau**, pilih **Status Kondisi**, tulis **Catatan**, lalu tekan **Simpan Laporan**.
+2. Laporan muncul di daftar di bawah form.
+3. Tekan **Edit** pada kartu untuk mengubah data, lalu tekan **Update Laporan** (atau **Batal**).
+4. Tekan **Hapus** lalu konfirmasi untuk menghapus laporan.
+
+---
+
+Dibuat oleh **Daniel Setiawan** (NIM 41155050240018) – Teknik Informatika, Universitas Langlangbuana.
